@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NIKI INDAH | Inovasi Digital Masa Depan</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;800&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#005159",
+                    "on-surface": "#e6ebf4",
+                    "surface-dim": "#090f15",
+                    "primary-fixed": "#64a1ff",
+                    "on-tertiary": "#005b63",
+                    "on-surface-variant": "#a6abb4",
+                    "surface-container-lowest": "#000000",
+                    "on-tertiary-fixed": "#003d42",
+                    "on-error-container": "#ffa8a3",
+                    "outline-variant": "#424850",
+                    "on-primary-fixed-variant": "#002b5c",
+                    "surface-bright": "#242d37",
+                    "surface-container": "#131a22",
+                    "on-primary-fixed": "#000000",
+                    "tertiary-container": "#56e7f7",
+                    "secondary-container": "#006878",
+                    "on-secondary": "#004753",
+                    "error-dim": "#d7383b",
+                    "background": "#090f15",
+                    "surface": "#090f15",
+                    "secondary-fixed": "#58e3ff",
+                    "on-primary-container": "#00224b",
+                    "surface-container-highest": "#1e272f",
+                    "tertiary": "#8bf2ff",
+                    "primary": "#7fafff",
+                    "primary-fixed-dim": "#4593ff",
+                    "surface-tint": "#7fafff",
+                    "on-background": "#e6ebf4",
+                    "primary-container": "#64a1ff",
+                    "on-secondary-fixed": "#003a44",
+                    "outline": "#70767e",
+                    "on-error": "#490006",
+                    "error-container": "#9f0519",
+                    "secondary": "#45d8f4",
+                    "tertiary-fixed-dim": "#43d9e9",
+                    "secondary-fixed-dim": "#41d5f1",
+                    "error": "#ff716c",
+                    "primary-dim": "#0073e0",
+                    "tertiary-dim": "#43d9e9",
+                    "inverse-on-surface": "#50565d",
+                    "on-secondary-fixed-variant": "#005967",
+                    "inverse-surface": "#f7f9ff",
+                    "inverse-primary": "#005db9",
+                    "surface-container-low": "#0d141b",
+                    "surface-variant": "#1e272f",
+                    "tertiary-fixed": "#56e7f7",
+                    "on-tertiary-fixed-variant": "#005c64",
+                    "secondary-dim": "#2ec9e6",
+                    "on-secondary-container": "#ebfaff",
+                    "on-primary": "#002e60",
+                    "surface-container-high": "#182028"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Manrope"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .ethereal-glow {
+            background: radial-gradient(circle at 50% 50%, rgba(127, 175, 255, 0.15) 0%, rgba(9, 15, 21, 0) 70%);
+        }
+        .grid-pattern {
+            background-image: linear-gradient(rgba(127, 175, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(127, 175, 255, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 rounded-b-2xl bg-[#090f15]/70 backdrop-blur-xl shadow-2xl shadow-blue-900/10 transition-all duration-300">
+<div class="max-w-7xl mx-auto flex justify-between items-center px-8 py-4">
+<div class="text-2xl font-black tracking-tighter text-[#7fafff]">NIKI INDAH</div>
+<div class="hidden md:flex items-center gap-8 font-['Manrope'] text-sm tracking-wide">
+<a class="text-[#7fafff] border-b-2 border-[#7fafff] pb-1" href="#hero">Beranda</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#tentang">Tentang</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#layanan">Layanan</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#portofolio">Portofolio</a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#kontak">Kontak</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-bold text-sm hover:bg-primary-container transition-all scale-95 active:opacity-80">
+                Mulai Proyek
+            </button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20" id="hero">
+<div class="absolute inset-0 grid-pattern opacity-40"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] ethereal-glow"></div>
+<div class="relative z-10 max-w-5xl mx-auto px-8 text-center">
+<span class="inline-block font-label text-secondary tracking-[0.3em] uppercase mb-6 text-sm font-semibold">Future-Proof Your Vision</span>
+<h1 class="font-headline text-5xl md:text-8xl font-extrabold tracking-tighter leading-tight mb-8">
+                Inovasi Digital <br/>
+<span class="bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-primary-fixed">Masa Depan</span>
+</h1>
+<p class="font-body text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto mb-10 leading-relaxed">
+                Kami adalah agen kreatif teknologi yang mengubah ide kompleks menjadi pengalaman digital yang intuitif dan berdampak global. Bergabunglah dalam revolusi digital bersama Azure.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-bold text-lg hover:shadow-lg hover:shadow-primary/20 transition-all flex items-center justify-center gap-2 group">
+                    Mulai Proyek 
+                    <span class="material-symbols-outlined transition-transform group-hover:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-surface-container-highest/50 backdrop-blur-md border border-outline-variant/30 text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-surface-container-highest transition-all">
+                    Lihat Showreel
+                </button>
+</div>
+</div>
+</section>
+<!-- Tentang Kami Section -->
+<section class="py-32 bg-surface-container-low relative" id="tentang">
+<div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-square rounded-3xl overflow-hidden bg-surface-container-high shadow-2xl">
+<img alt="Abstract tech visual" class="w-full h-full object-cover mix-blend-luminosity hover:mix-blend-normal transition-all duration-700" data-alt="Abstract composition of glowing blue fiber optics and digital neural networks in a dark futuristic environment with soft depth of field" src="Niki.jpeg"/>
+</div>
+<div class="absolute -bottom-8 -right-8 bg-surface-container-highest p-8 rounded-2xl border border-outline-variant/20 shadow-xl hidden lg:block">
+<div class="text-4xl font-black text-primary mb-1 tracking-tight">18+</div>
+<div class="text-xs uppercase tracking-widest text-on-surface-variant font-label">Tahun Pengalaman</div>
+</div>
+</div>
+<div>
+<span class="font-label text-secondary tracking-widest uppercase mb-4 block font-bold">Tentang Kami</span>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold mb-8 tracking-tight">Membangun Ekosistem yang Relevan.</h2>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8">
+                    Lahir dari keinginan untuk mendobrak batas antara estetika dan fungsionalitas, Azure Ethereal Digital hadir sebagai partner strategis bagi perusahaan yang haus akan transformasi. Kami tidak hanya membuat website, kami merancang masa depan bisnis Anda melalui teknologi mutakhir.
+                </p>
+<div class="grid grid-cols-2 gap-8">
+<div class="space-y-3">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="rocket_launch">rocket_launch</span>
+<h4 class="font-bold text-lg">Visi Cepat</h4>
+<p class="text-sm text-slate-400">Akselerasi pertumbuhan bisnis melalui solusi IT yang agile dan terukur.</p>
+</div>
+<div class="space-y-3">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="hub">hub</span>
+<h4 class="font-bold text-lg">Inovasi Terpadu</h4>
+<p class="text-sm text-slate-400">Integrasi teknologi AI dan desain berpusat pada manusia untuk hasil maksimal.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Layanan Section -->
+<section class="py-32 relative" id="layanan">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div class="max-w-2xl">
+<span class="font-label text-secondary tracking-widest uppercase mb-4 block font-bold">Layanan Kami</span>
+<h2 class="font-headline text-4xl md:text-6xl font-extrabold tracking-tight">Keahlian yang <br/> Menggerakkan Industri.</h2>
+</div>
+<p class="text-on-surface-variant max-w-sm">Solusi end-to-end yang dirancang khusus untuk memenuhi kebutuhan unik ekosistem digital perusahaan Anda.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Service 1 -->
+<div class="group p-8 rounded-3xl bg-surface-container-high hover:bg-surface-bright transition-all duration-500 flex flex-col h-full border border-outline-variant/10">
+<div class="w-14 h-14 rounded-2xl bg-primary-container/20 flex items-center justify-center mb-12 group-hover:bg-primary-container/40 transition-colors">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="query_stats">query_stats</span>
+</div>
+<h3 class="font-bold text-xl mb-4">Strategi Digital</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Analisis mendalam dan blueprint strategis untuk memenangkan pasar kompetitif.</p>
+<div class="mt-auto">
+<span class="text-primary text-xs font-bold uppercase tracking-widest flex items-center gap-2">Pelajari <span class="material-symbols-outlined text-sm" data-icon="trending_flat">trending_flat</span></span>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="group p-8 rounded-3xl bg-surface-container-high hover:bg-surface-bright transition-all duration-500 flex flex-col h-full border border-outline-variant/10">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/20 flex items-center justify-center mb-12 group-hover:bg-secondary-container/40 transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="layers">layers</span>
+</div>
+<h3 class="font-bold text-xl mb-4">Desain UI/UX</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Pengalaman pengguna yang emosional dan antarmuka yang memanjakan mata.</p>
+<div class="mt-auto">
+<span class="text-secondary text-xs font-bold uppercase tracking-widest flex items-center gap-2">Pelajari <span class="material-symbols-outlined text-sm" data-icon="trending_flat">trending_flat</span></span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="group p-8 rounded-3xl bg-surface-container-high hover:bg-surface-bright transition-all duration-500 flex flex-col h-full border border-outline-variant/10">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-container/20 flex items-center justify-center mb-12 group-hover:bg-tertiary-container/40 transition-colors">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="code">code</span>
+</div>
+<h3 class="font-bold text-xl mb-4">Pengembangan Web</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Arsitektur web yang robust, aman, dan berperforma tinggi menggunakan tech stack terbaru.</p>
+<div class="mt-auto">
+<span class="text-tertiary text-xs font-bold uppercase tracking-widest flex items-center gap-2">Pelajari <span class="material-symbols-outlined text-sm" data-icon="trending_flat">trending_flat</span></span>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="group p-8 rounded-3xl bg-surface-container-high hover:bg-surface-bright transition-all duration-500 flex flex-col h-full border border-outline-variant/10">
+<div class="w-14 h-14 rounded-2xl bg-primary-fixed-dim/20 flex items-center justify-center mb-12 group-hover:bg-primary-fixed-dim/40 transition-colors">
+<span class="material-symbols-outlined text-primary-fixed text-3xl" data-icon="campaign">campaign</span>
+</div>
+<h3 class="font-bold text-xl mb-4">Pemasaran Kreatif</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-8">Kampanye berbasis data yang memperluas jangkauan dan memperkuat loyalitas brand.</p>
+<div class="mt-auto">
+<span class="text-primary-fixed text-xs font-bold uppercase tracking-widest flex items-center gap-2">Pelajari <span class="material-symbols-outlined text-sm" data-icon="trending_flat">trending_flat</span></span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Portofolio Section (Bento Grid) -->
+<section class="py-32 bg-surface-container-low" id="portofolio">
+<div class="max-w-7xl mx-auto px-8">
+<div class="mb-20 text-center">
+<span class="font-label text-secondary tracking-widest uppercase mb-4 block font-bold">Kurasi Karya</span>
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold tracking-tight">Karya Kami Berbicara.</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[400px]">
+<!-- Project 1 (Large) -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-3xl cursor-pointer">
+<img alt="Project 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Wide shot of a clean, futuristic smart home dashboard interface displayed on a tablet in a modern living room setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiYrEwN9EphcCHnJOOEtgmgL3O2vWbwHsd756WUZpeXho3U0jKh0Q16RVCt_VoVsSYQ1UF8zrGEaI5hS-WVhfuzf00QJbXWpUZMDyp6UW2CRJTbDpRDNWkRpTWLGTJz7HMHXXeLZDAr8_F_PzPlByYB5i4mRFITWnN25VMqnCmIE_nTNMxM34-q7KELlHgBSnSVO47asbsaeWU5ftgdJC43mz_tLVCF1zmtzaiis4j6TZ4h13mixme8ZVel6EUmJMRq8ORjfEr9g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent opacity-60 group-hover:opacity-80 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform">
+<p class="font-label text-primary text-xs font-bold tracking-widest uppercase mb-2">Fintech App</p>
+<h4 class="text-3xl font-bold mb-2">Ethereal Wallet v2</h4>
+<p class="text-on-surface-variant max-w-md line-clamp-2 opacity-0 group-hover:opacity-100 transition-opacity">Redesain ekosistem keuangan digital dengan fokus pada keamanan biometrik.</p>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group relative overflow-hidden rounded-3xl cursor-pointer">
+<img alt="Project 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up of a high-end luxury watch website design showing micro-interactions and golden textures on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh-WM4V9zzrwpwqSbdCDC4poLbnZC6xEuc_UhnveJhLiidyv2J1R15qGgcAnD8sD1RtYUx8dTJz6T1ZUNeCFpa2jbHDJbTVX-6mNcC4H-oIuY2CcDF_exI3TvCvdhW5S8AIRLmYBmvzBmZ2NhHR15GyBTCDQ_TfglJvCKVb2cs0MMX640JL4xYrNjWjDZfXds9UR97z1IIQkuNYOHzbPR_Z0lhjRRSlp8hMSrcKxOLhSZutnR9sHJgqNqpIDc-ZgxxwV54vrLF6Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<p class="font-label text-secondary text-xs font-bold tracking-widest uppercase mb-2">Web Experience</p>
+<h4 class="text-2xl font-bold">Chronos Luxury</h4>
+</div>
+</div>
+<!-- Project 3 -->
+<div class="group relative overflow-hidden rounded-3xl cursor-pointer">
+<img alt="Project 3" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Abstract visualization of big data streaming through space with glowing blue particles and lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLO-6wsp8iJ7dtyhphpuhJa65kINLOZqALBAR8fDAey-DTvMq9UBrAXiRQz9owN6Si7ZxDcuudGrtyqxi7Zsrro7r4NX0YdpeOcDvIaOQh_olZZWhS4pPbMbMq05eUw3Jqx74AxC-5gtOqNCeQWdcxKnM_Ci0XEZtOfLhpNwlqnsPlotYh9eLwHyFN6jAd4ce_WgPdf-VVva84JpD-V_c_RDfckrJhK-wwE-PcBjLJZ6EE7DyEhaQJH3NptIhmd2OLc7ciHeL6ng"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<p class="font-label text-tertiary text-xs font-bold tracking-widest uppercase mb-2">AI Platform</p>
+<h4 class="text-2xl font-bold">Nexus Analytics</h4>
+</div>
+</div>
+<!-- Project 4 (Wide) -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-3xl cursor-pointer">
+<img alt="Project 4" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Modern workspace with multiple high-resolution monitors showing complex web development code and 3D renders" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPHq3VyiNUOwH4AtEgX3suprxeWmroOtsh10EO3YYNluaavQyFOFjn8ZOXDA8UVvxeSrmQlGCyXaE3jCdDzGJhrjyPpOBNEcEq6Z4W8JYb31-p8wsl1wfKOaX6WyS6YAE2SgvfYkFeBjVv9eng1pvU2AmGIB67xHiSXc_jVy09pSvbu7efXPm8urlolMzf2H4bwE0Jy1s31ZLsS8AzkCTOC7yO-k7HzFVI6G_VtuS9rTKA09zRDgojRl0UNpqsqzwu7zyB8tl4VA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent opacity-60 group-hover:opacity-80 transition-opacity"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full transform translate-y-4 group-hover:translate-y-0 transition-transform">
+<p class="font-label text-primary-fixed text-xs font-bold tracking-widest uppercase mb-2">E-Commerce</p>
+<h4 class="text-3xl font-bold mb-2">Nebula Marketplace</h4>
+<p class="text-on-surface-variant max-w-md line-clamp-2 opacity-0 group-hover:opacity-100 transition-opacity">Pengembangan platform belanja berbasis AR untuk industri fashion global.</p>
+</div>
+</div>
+</div>
+<div class="mt-16 text-center">
+<button class="bg-surface-container-highest border border-outline-variant/30 text-white px-8 py-3 rounded-full font-bold hover:bg-surface-bright transition-all">
+                    Lihat Semua Proyek
+                </button>
+</div>
+</div>
+</section>
+<!-- Kontak Section -->
+<section class="py-32 relative" id="kontak">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid lg:grid-cols-2 gap-20">
+<div>
+<span class="font-label text-secondary tracking-widest uppercase mb-4 block font-bold">Hubungi Kami</span>
+<h2 class="font-headline text-4xl md:text-6xl font-extrabold tracking-tight mb-8">Mari Mulai <br/> Sesuatu yang Besar.</h2>
+<p class="text-on-surface-variant text-lg mb-12">Punya ide revolusioner atau butuh konsultasi digital? Tim kami siap mendengarkan dan membantu Anda merealisasikannya.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="material-symbols-outlined" data-icon="mail">mail</span>
+</div>
+<span class="text-lg font-semibold">NIKI INDAH@Gmail.com</span>
+</div>
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+</div>
+<span class="text-lg font-semibold">+62 821 3456 7890</span>
+</div>
+<div class="flex items-center gap-4 group cursor-pointer">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+</div>
+<span class="text-lg font-semibold">Bangkinang Kampar  Riau, Indonesia</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 md:p-12 rounded-3xl border border-outline-variant/10 shadow-2xl relative">
+<div class="absolute -top-10 -right-10 w-40 h-40 ethereal-glow opacity-50"></div>
+<form class="space-y-6 relative z-10">
+<div class="grid md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-on-surface-variant font-bold">Nama Lengkap</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-secondary text-on-background py-4 px-6 transition-all" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-on-surface-variant font-bold">Alamat Email</label>
+<input class="w-full bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-secondary text-on-background py-4 px-6 transition-all" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-on-surface-variant font-bold">Layanan yang Dibutuhkan</label>
+<select class="w-full bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-secondary text-on-background py-4 px-6 transition-all">
+<option>Desain UI/UX</option>
+<option>Web Development</option>
+<option>Digital Strategy</option>
+<option>Lainnya</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-on-surface-variant font-bold">Pesan Anda</label>
+<textarea class="w-full bg-surface-container-highest border-none rounded-xl focus:ring-2 focus:ring-secondary text-on-background py-4 px-6 transition-all" placeholder="Ceritakan proyek Anda..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-bold text-lg hover:bg-primary-container transition-all shadow-lg shadow-primary/20">Kirim Pesan</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#0d141b] w-full border-t border-white/5">
+<div class="max-w-7xl mx-auto px-8 py-12 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-xl font-bold text-white tracking-tighter">NIKI INDAH <span class="text-primary">ETHEREAL</span></div>
+<div class="flex gap-8 font-['Manrope'] text-sm text-slate-400">
+<a class="hover:text-[#7fafff] transition-colors opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="hover:text-[#7fafff] transition-colors opacity-80 hover:opacity-100" href="#">Instagram</a>
+<a class="hover:text-[#7fafff] transition-colors opacity-80 hover:opacity-100" href="#">Dribbble</a>
+<a class="hover:text-[#7fafff] transition-colors opacity-80 hover:opacity-100" href="#">X (Twitter)</a>
+</div>
+<div class="font-['Manrope'] text-sm text-slate-400 opacity-60">
+                © 2026 Niki Indah Ethereal Digital. Hak Cipta Dilindungi.
+            </div>
+</div>
+</footer>
+<!-- Floating Action Button -->
+<button class="fixed bottom-8 right-8 w-16 h-16 bg-secondary text-on-secondary rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-50 md:hidden">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+</button>
+</body></html>
